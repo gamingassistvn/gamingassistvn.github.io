@@ -71,48 +71,51 @@ body {
 .bs-brand {
   display: inline-flex;
   align-items: center;
-  gap: 11px;
+  gap: 10px;
   text-decoration: none;
   color: var(--bs-navy);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .bs-brand img {
-  width: 40px;
-  height: 40px;
-  border-radius: 11px;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
   box-shadow: 0 4px 12px rgba(5, 150, 105, 0.22);
+  flex-shrink: 0;
 }
 
 .bs-brand-title {
-  font-size: 20px;
+  font-size: 19.5px;
   font-weight: 800;
   letter-spacing: -0.4px;
   color: var(--bs-navy);
-}
-
-.bs-brand-sub {
-  display: block;
-  font-size: 11px;
-  font-weight: 700;
-  color: var(--bs-emerald);
-  letter-spacing: 0.3px;
-  margin-top: -3px;
+  white-space: nowrap;
 }
 
 .bs-nav-links {
   display: flex;
   align-items: center;
-  gap: 6px;
+  justify-content: center;
+  gap: 4px;
   list-style: none;
+  flex-wrap: nowrap;
+}
+
+.bs-nav-links li {
+  white-space: nowrap;
 }
 
 .bs-nav-links a {
+  display: inline-block;
   text-decoration: none;
   color: var(--bs-text);
   font-size: 14px;
   font-weight: 600;
-  padding: 7px 12px;
+  padding: 7px 13px;
   border-radius: 9px;
+  white-space: nowrap;
   transition: all 0.18s ease;
 }
 
@@ -125,6 +128,8 @@ body {
   display: flex;
   align-items: center;
   gap: 10px;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 .bs-lang-switch {
