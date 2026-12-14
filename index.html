@@ -12,592 +12,452 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Assist Gaming & Tech Studio | Official Developer Portal</title>
-  <meta name="description" content="Official developer portal for Assist Gaming & Tech Studio. Makers of BillSnap AI, T11 Auto Helper, MinePuzzle Daily, and smart mobile utilities.">
-  <meta name="keywords" content="BillSnap AI, T11 Auto Helper, MinePuzzle Daily, Android, iOS, Flutter, Developer Portal">
+  <title>BillSnap AI — AI Receipt Scanner &amp; Official Tax Form Exporter (US, UK, CA, AU)</title>
+  <meta name="description" content="Scan paper receipts &amp; PDF invoices with AI and export official live-formula Excel tax forms for US (IRS Schedule C), UK (HMRC SA103), Canada (CRA T2125), Australia (ATO) &amp; 91 languages. No login required, 100% on-device privacy.">
+  <meta name="keywords" content="BillSnap AI, AI Receipt Scanner, IRS Schedule C Excel, HMRC SA103 Self Assessment, CRA Form T2125, ATO Sole Trader Tax, Expense Tracker No Login, PDF Receipt Annex">
+  <link rel="canonical" href="https://gamingassistvn.github.io/">
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="Assist Gaming & Tech Studio">
-  <meta property="og:description" content="Discover smart AI utilities, Android productivity assistants, and high-performance mobile games.">
-  <meta property="og:image" content="https://gamingassistvn.github.io/assets/icons/studio_og.jpg">
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:title" content="BillSnap AI — AI Receipt Scanner &amp; Official Multi-Country Tax Forms">
+  <meta property="og:description" content="Snap receipts and export live-formula Excel tax workbooks for US IRS Schedule C, UK HMRC SA103, Canada CRA T2125 &amp; Australia ATO. No login required, 100% on-device privacy.">
+  <meta property="og:image" content="https://gamingassistvn.github.io/assets/billsnap/app_icon.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gamingassistvn.github.io/">
+  <meta name="apple-itunes-app" content="app-id=6825898700">
 
-  <!-- Favicons -->
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
-  <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png?v=2">
-  <link rel="shortcut icon" href="/favicon.ico?v=2">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+  <!-- Favicons (BillSnap AI Official Green Receipt Icon) -->
+  <link rel="icon" type="image/png" href="assets/billsnap/app_icon.png">
+  <link rel="apple-touch-icon" href="assets/billsnap/app_icon.png">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css?v=2">
-  <style>
-    .lang-tabs {
-      display: inline-flex;
-      align-items: center;
-      background: rgba(255, 255, 255, 0.07);
-      border: 1px solid var(--border-glass);
-      border-radius: 24px;
-      padding: 3px;
-      gap: 2px;
+  <!-- Structured Data (SoftwareApplication) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "BillSnap AI - Receipt Scanner",
+    "operatingSystem": "iOS, Android",
+    "applicationCategory": "FinanceApplication",
+    "softwareVersion": "1.1.0",
+    "description": "AI receipt scanner and expense tax workbook generator with official forms for US (IRS Schedule C), UK (HMRC SA103S/SA103F), Canada (CRA T2125), Australia (ATO NAT 2816/2679), and 91 global languages. Zero account required, 100% on-device SQLite privacy.",
+    "downloadUrl": [
+      "https://apps.apple.com/app/billsnap-ai-receipt-scanner/id6825898700",
+      "https://play.google.com/store/apps/details?id=com.billsnap.ai"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
     }
-    .lang-tab-btn {
-      background: transparent;
-      border: none;
-      color: var(--text-dim);
-      padding: 6px 14px;
-      border-radius: 20px;
-      font-family: inherit;
-      font-weight: 800;
-      font-size: 13px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      transition: all 0.2s ease;
-    }
-    .lang-tab-btn:hover {
-      color: #FFFFFF;
-    }
-    .lang-tab-btn.active {
-      background: linear-gradient(135deg, var(--accent-purple), var(--accent-cyan));
-      color: #FFFFFF;
-      box-shadow: 0 2px 12px rgba(124, 108, 255, 0.4);
-    }
-    .products-container {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-    .product-showcase-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-glass);
-      border-radius: 28px;
-      padding: 40px;
-      margin-bottom: 40px;
-      display: flex;
-      flex-direction: column;
-      gap: 32px;
-      backdrop-filter: blur(16px);
-      transition: all 0.3s ease;
-    }
-    @media (min-width: 860px) {
-      .product-showcase-card {
-        flex-direction: row;
-        align-items: center;
-      }
-    }
-    .product-showcase-card:hover {
-      border-color: rgba(255, 255, 255, 0.2);
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
-    }
-    .product-showcase-t11 {
-      border-color: rgba(0, 230, 118, 0.22);
-    }
-    .product-showcase-t11:hover {
-      border-color: rgba(0, 230, 118, 0.45);
-      box-shadow: 0 20px 45px rgba(0, 230, 118, 0.14);
-    }
-    .product-info-col {
-      flex: 1.2;
-    }
-    .product-image-col {
-      flex: 0.8;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-    }
-    .phone-mockup-mini {
-      width: 100%;
-      max-width: 245px;
-      border-radius: 32px;
-      border: 8px solid #1A1D2E;
-      background: #000;
-      box-shadow: 0 20px 40px rgba(0, 229, 255, 0.25);
-      overflow: hidden;
-      position: relative;
-    }
-    .phone-mockup-t11 {
-      box-shadow: 0 20px 45px rgba(0, 230, 118, 0.28);
-    }
-    .phone-mockup-mini img,
-    .phone-mockup-mini video {
-      width: 100%;
-      display: block;
-    }
-    .phone-mockup-mini video {
-      aspect-ratio: 9 / 16;
-      background: #000;
-    }
-    .store-btn-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin: 24px 0 16px;
-    }
-    .app-meta-links {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 18px;
-      font-size: 13px;
-      color: var(--text-dim);
-    }
-    .app-meta-links a {
-      color: var(--accent-cyan);
-      text-decoration: none;
-      font-weight: 700;
-    }
-    .app-meta-links a:hover {
-      text-decoration: underline;
-    }
-    .grid-2-apps {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 24px;
-      margin-bottom: 60px;
-    }
-    .compact-app-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-glass);
-      border-radius: 24px;
-      padding: 32px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      backdrop-filter: blur(12px);
-      transition: all 0.3s ease;
-    }
-    .compact-app-card:hover {
-      border-color: rgba(255, 255, 255, 0.2);
-      transform: translateY(-4px);
-    }
-    @media (max-width: 768px) {
-      .nav-links {
-        display: none;
-      }
-      .product-showcase-card {
-        padding: 26px 22px;
-      }
-    }
-  </style>
+  }
+  </script>
+
+  <link rel="stylesheet" href="css/billsnap-fintech.css?v=110">
 </head>
 <body>
 
-  <!-- Navigation with Explicit EN / VI Tabs -->
-  <nav class="navbar">
-    <div class="container nav-container">
-      <a href="index.html" class="brand">
-        <img src="assets/icons/studio_logo.png" alt="Assist Gaming & Tech Studio" width="42" height="42" class="brand-logo-img" style="width: 42px; height: 42px; border-radius: 10px; object-fit: cover; flex-shrink: 0; box-shadow: 0 4px 16px rgba(0, 229, 255, 0.28);">
-        <div class="brand-name">Assist Studio</div>
+  <!-- Sticky Navigation -->
+  <nav class="bs-navbar">
+    <div class="bs-container bs-nav-inner">
+      <a href="#top" class="bs-brand">
+        <img src="assets/billsnap/app_icon.png" alt="BillSnap AI Icon" width="40" height="40">
+        <div>
+          <span class="bs-brand-title">BillSnap AI</span>
+          <span class="bs-brand-sub" data-i18n="brand_sub">AI Receipt &amp; Tax Form Assistant</span>
+        </div>
       </a>
-      <ul class="nav-links">
-        <li><a href="index.html" class="active" data-i18n="nav_home">Home</a></li>
-        <li><a href="#apps" data-i18n="nav_apps">Apps & Games</a></li>
-        <li><a href="#about" data-i18n="nav_about">About</a></li>
-        <li><a href="privacy.html" data-i18n="nav_privacy">Privacy Center</a></li>
+
+      <ul class="bs-nav-links">
+        <li><a href="#tax-forms" data-i18n="nav_forms">Country Tax Forms</a></li>
+        <li><a href="#security" data-i18n="nav_security">No-Login Privacy</a></li>
+        <li><a href="#demo" data-i18n="nav_demo">App Tour</a></li>
+        <li><a href="#comparison" data-i18n="nav_compare">Comparison</a></li>
+        <li><a href="#support" data-i18n="nav_support">Support</a></li>
+        <li><a href="privacy/billsnap.html" data-i18n="nav_privacy">Privacy Policy</a></li>
         <li><a href="terms.html" data-i18n="nav_terms">Terms</a></li>
       </ul>
-      <div class="lang-tabs" role="tablist" aria-label="Language Switcher">
-        <button type="button" id="lang-tab-en" class="lang-tab-btn active" onclick="setLanguage('en')">🇬🇧 EN</button>
-        <button type="button" id="lang-tab-vi" class="lang-tab-btn" onclick="setLanguage('vi')">🇻🇳 VI</button>
+
+      <div class="bs-nav-actions">
+        <div class="bs-lang-switch" role="tablist" aria-label="Language">
+          <button type="button" id="bs-lang-en" class="bs-lang-btn active" onclick="setBillSnapLang('en')">EN</button>
+          <button type="button" id="bs-lang-vi" class="bs-lang-btn" onclick="setBillSnapLang('vi')">VI</button>
+        </div>
+        <a href="https://apps.apple.com/app/billsnap-ai-receipt-scanner/id6825898700"
+           target="_blank"
+           rel="noopener"
+           data-store-track="ios_navbar"
+           class="bs-btn-nav"
+           data-i18n="nav_download">Download Free</a>
       </div>
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <header class="hero">
-    <div class="container">
-      <div class="hero-badge">
-        <span data-i18n="hero_badge">✨ OFFICIAL DEVELOPER PORTAL</span>
+  <!-- Khối 1: Hero Section -->
+  <header id="top" class="bs-hero">
+    <div class="bs-container bs-hero-grid">
+      <div>
+        <div class="bs-pill-badge" data-i18n="hero_badge">
+          ✨ NEW v1.1.0 • OFFICIAL TAX FORMS FOR US, UK, CANADA &amp; AUSTRALIA
+        </div>
+
+        <h1 class="bs-hero-title">
+          <span data-i18n="hero_title_1">Snap Receipts. Export </span><span class="accent" data-i18n="hero_title_accent">Official Tax Forms</span><span data-i18n="hero_title_2"> in One Tap.</span>
+        </h1>
+
+        <p class="bs-hero-sub" data-i18n="hero_sub">
+          Built for freelancers, sole traders, independent contractors, and small businesses. Extract crumpled receipts &amp; PDF invoices with AI, apply local tax deduction rules automatically, and export live-formula Excel (.xlsx) workbooks + PDF Receipt Photo Annexes.
+        </p>
+
+        <div class="bs-free-box">
+          <div class="bs-free-box-title" data-i18n="free_box_title">
+            🎁 Transparent Free Start — Try Everything Before Subscribing:
+          </div>
+          <ul class="bs-free-list">
+            <li data-i18n="free_1">15 Free AI Receipt Scans Included</li>
+            <li data-i18n="free_2">Free Live-Formula Excel &amp; PDF Annex Exports</li>
+            <li data-i18n="free_3">No Login or Account Creation Required</li>
+          </ul>
+        </div>
+
+        <!-- Official Verified Store Links -->
+        <div class="bs-store-row">
+          <a href="https://apps.apple.com/app/billsnap-ai-receipt-scanner/id6825898700"
+             target="_blank"
+             rel="noopener"
+             data-store-track="ios_hero"
+             class="bs-store-btn">
+            <span class="bs-store-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/>
+              </svg>
+            </span>
+            <span>
+              <span class="bs-store-sub" data-i18n="store_apple_sub">Download on the</span>
+              <span class="bs-store-main">App Store</span>
+            </span>
+          </a>
+
+          <a href="https://play.google.com/store/apps/details?id=com.billsnap.ai"
+             target="_blank"
+             rel="noopener"
+             data-store-track="android_hero"
+             class="bs-store-btn secondary">
+            <span class="bs-store-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.33V3.144c0-.517.224-.996.61-1.33zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1.25 1.25 0 0 1 0 2.165l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
+              </svg>
+            </span>
+            <span>
+              <span class="bs-store-sub" data-i18n="store_google_sub">Get it on</span>
+              <span class="bs-store-main">Google Play</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="bs-market-flags">
+          <span class="bs-flag-chip" data-i18n="flag_us">🇺🇸 US IRS Schedule C</span>
+          <span class="bs-flag-chip" data-i18n="flag_uk">🇬🇧 UK HMRC SA103</span>
+          <span class="bs-flag-chip" data-i18n="flag_ca">🇨🇦 Canada CRA T2125</span>
+          <span class="bs-flag-chip" data-i18n="flag_au">🇦🇺 Australia ATO</span>
+          <span class="bs-flag-chip" data-i18n="flag_gl">🌍 91 Languages</span>
+        </div>
       </div>
-      <h1 class="hero-title">
-        <span data-i18n="hero_title_1">Smart Utilities.</span><br>
-        <span data-i18n="hero_title_2">Next-Gen Experiences.</span>
-      </h1>
-      <p class="hero-desc" data-i18n="hero_desc">
-        We are an independent studio creating AI-powered financial tools, smart Android productivity assistants, and high-performance mobile games.
-      </p>
+
+      <div class="bs-hero-visual">
+        <div class="bs-phone-mockup">
+          <img id="bs-hero-screen" src="assets/billsnap/screens/en/01_home_ledger.png" alt="BillSnap AI Smart Expense &amp; Tax Ledger">
+        </div>
+        <p class="bs-floating-note" data-i18n="mockup_note">
+          Runs natively on iPhone &amp; Android • Zero account registration
+        </p>
+      </div>
     </div>
   </header>
 
-  <!-- Main Section: Products (Apps & Games) -->
-  <main class="products-container" id="apps">
-    
-    <div style="margin-bottom: 24px;">
-      <h2 style="font-size: 28px; font-weight: 900; color: #FFFFFF;" data-i18n="section_products">
-        Featured Products
-      </h2>
-    </div>
-
-    <!-- Product 1: T11 Auto Helper (Flagship Android Utility with Localized EN/VI Video) -->
-    <div class="product-showcase-card product-showcase-t11" id="t11">
-      <div class="product-info-col">
-        <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 16px;">
-          <img src="assets/icons/t11_helper.png" alt="T11 Auto Helper" style="width: 58px; height: 58px; border-radius: 15px; box-shadow: 0 6px 16px rgba(0,230,118,0.28);">
-          <div>
-            <span style="font-size: 11px; font-weight: 800; color: #00E676; text-transform: uppercase; letter-spacing: 1px;" data-i18n="t11_category">ANDROID UTILITY • 5,000+ DOWNLOADS</span>
-            <h3 style="font-size: 26px; font-weight: 900; color: #FFFFFF; margin: 2px 0;">T11 Auto Helper</h3>
-          </div>
-        </div>
-
-        <p style="color: var(--text-dim); line-height: 1.7; font-size: 15px;" data-i18n="t11_desc">
-          Daily squad condition, rest (Green), and morale (Red) assistant for football managers on Android 11+. Powered by official Android Accessibility touch gestures with one-time screen calibration, floating one-tap control bar, 15 languages, and 100% on-device privacy.
+  <!-- Khối 2: Interactive 5-Tab Country Tax Workbooks -->
+  <section id="tax-forms" class="bs-section">
+    <div class="bs-container">
+      <div class="bs-section-head">
+        <span class="bs-eyebrow" data-i18n="tax_eyebrow">BUILT-IN GOVERNMENT TAX WORKBOOKS</span>
+        <h2 class="bs-section-title" data-i18n="tax_heading">Not Just a CSV Dump — Real Country Tax Forms</h2>
+        <p class="bs-section-desc" data-i18n="tax_desc">
+          Select your tax jurisdiction below to see the exact government form structure, fiscal year, and tax deduction caps automated by BillSnap AI.
         </p>
-
-        <!-- Google Play Button -->
-        <div class="store-btn-row">
-          <a href="https://play.google.com/store/apps/details?id=com.top11.autocollector" target="_blank" rel="noopener" class="btn-store" style="border-color: rgba(0, 230, 118, 0.45);">
-            <span class="btn-store-icon" style="color: #00E676;">▶</span>
-            <div>
-              <span class="btn-store-sub" data-i18n="gp_get_it">GET IT ON</span>
-              <span class="btn-store-main">Google Play</span>
-            </div>
-          </a>
-        </div>
-
-        <!-- Direct Links to Dedicated Video Landing Page & Privacy Policy -->
-        <div class="app-meta-links">
-          <a href="t11.html" style="color: #FFFFFF; background: rgba(0, 230, 118, 0.16); border: 1px solid #00E676; padding: 8px 16px; border-radius: 12px; text-decoration: none;" data-i18n="btn_t11_details">
-            View App Guide &amp; Full Video &rarr;
-          </a>
-          <a href="https://www.facebook.com/reel/2073357523342734/" target="_blank" rel="noopener" style="color: #60A5FA; background: rgba(59, 130, 246, 0.14); border: 1px solid rgba(59, 130, 246, 0.45); padding: 8px 14px; border-radius: 12px; text-decoration: none;">
-            🎬 Watch Official Reel
-          </a>
-          <a href="privacy/t11.html" style="color: #00E676;" data-i18n="link_billsnap_privacy">
-            🛡️ Privacy Policy
-          </a>
-        </div>
       </div>
 
-      <!-- Localized Video Preview (EN video on EN tab, VI video on VI tab) -->
-      <div class="product-image-col">
-        <div class="phone-mockup-mini phone-mockup-t11">
-          <video id="home-t11-video"
-                 poster="assets/t11/poster_en.jpg"
-                 playsinline
-                 controls
-                 muted
-                 loop
-                 preload="metadata">
-            <source id="home-t11-video-src" src="assets/t11/demo_en.mp4" type="video/mp4">
-          </video>
-        </div>
-        <span style="font-size: 12px; color: var(--text-dim); margin-top: 10px;" data-i18n="t11_video_note">
-          ▶ English Demo Video (Switch EN / VI above)
-        </span>
-      </div>
-    </div>
-
-    <!-- Product 2: BillSnap AI (Flagship AI Utility with Screen Preview) -->
-    <div class="product-showcase-card">
-      <div class="product-info-col">
-        <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 16px;">
-          <img src="assets/billsnap/app_icon.png" alt="BillSnap AI" style="width: 54px; height: 54px; border-radius: 14px; box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
-          <div>
-            <span style="font-size: 11px; font-weight: 800; color: var(--accent-cyan); text-transform: uppercase; letter-spacing: 1px;" data-i18n="billsnap_category">AI UTILITY • EXPENSE ORGANIZER</span>
-            <h3 style="font-size: 26px; font-weight: 900; color: #FFFFFF; margin: 2px 0;">BillSnap AI</h3>
-          </div>
-        </div>
-
-        <p style="color: var(--text-dim); line-height: 1.7; font-size: 15px;" data-i18n="billsnap_desc">
-          Smart receipt scanner powered by Gemini Vision AI. Automatically extracts vendor, date, and totals, then classifies expenses into 48 IRS Schedule C tax lines. 100% on-device privacy with cross-platform backup across all devices.
-        </p>
-
-        <!-- Store Buttons -->
-        <div class="store-btn-row">
-          <a href="https://apps.apple.com/app/billsnap-ai/id6817136538" target="_blank" rel="noopener" class="btn-store">
-            <span class="btn-store-icon">🍏</span>
-            <div>
-              <span class="btn-store-sub">DOWNLOAD ON THE</span>
-              <span class="btn-store-main">App Store</span>
-            </div>
-          </a>
-          <a href="https://play.google.com/store/apps/details?id=com.billsnap.ai" target="_blank" rel="noopener" class="btn-store">
-            <span class="btn-store-icon">▶</span>
-            <div>
-              <span class="btn-store-sub" data-i18n="gp_get_it">GET IT ON</span>
-              <span class="btn-store-main">Google Play</span>
-            </div>
-          </a>
-        </div>
-
-        <!-- Direct Links to Dedicated Screen and Privacy -->
-        <div class="app-meta-links">
-          <a href="billsnap.html" style="color: #FFFFFF; background: rgba(0, 229, 255, 0.15); border: 1px solid var(--accent-cyan); padding: 8px 16px; border-radius: 12px; text-decoration: none;" data-i18n="btn_view_details">
-            View App Details &amp; Screen &rarr;
-          </a>
-          <a href="privacy/billsnap.html" data-i18n="link_billsnap_privacy">
-            🛡️ Privacy Policy
-          </a>
-        </div>
+      <div class="bs-tax-tabs" role="tablist" aria-label="Tax Jurisdictions">
+        <button type="button" class="bs-tax-tab active" data-market="us" onclick="setBillSnapMarket('us')" data-i18n="tab_us">🇺🇸 US • Schedule C</button>
+        <button type="button" class="bs-tax-tab" data-market="uk" onclick="setBillSnapMarket('uk')" data-i18n="tab_uk">🇬🇧 UK • HMRC SA103</button>
+        <button type="button" class="bs-tax-tab" data-market="ca" onclick="setBillSnapMarket('ca')" data-i18n="tab_ca">🇨🇦 Canada • T2125</button>
+        <button type="button" class="bs-tax-tab" data-market="au" onclick="setBillSnapMarket('au')" data-i18n="tab_au">🇦🇺 Australia • ATO</button>
+        <button type="button" class="bs-tax-tab" data-market="global" onclick="setBillSnapMarket('global')" data-i18n="tab_global">🌍 Global • 91 Langs</button>
       </div>
 
-      <!-- Real Phone Screen (Swaps based on language EN/VI) -->
-      <div class="product-image-col">
-        <a href="billsnap.html" title="Click to view BillSnap details">
-          <div class="phone-mockup-mini">
-            <img id="home-billsnap-screen" src="assets/billsnap/screens/en/01_home_ledger.png" alt="BillSnap AI Screen">
-          </div>
-        </a>
-      </div>
-    </div>
-
-    <!-- Other Products Grid -->
-    <div class="grid-2-apps">
-      <!-- Product 3: MinePuzzle Daily -->
-      <div class="compact-app-card">
+      <div class="bs-tax-panel">
         <div>
-          <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 16px;">
-            <img src="assets/icons/minepuzzle_daily.png" alt="MinePuzzle Daily" style="width: 48px; height: 48px; border-radius: 12px;">
-            <div>
-              <span style="font-size: 11px; font-weight: 800; color: #B4C0FE; text-transform: uppercase;" data-i18n="mine_category">3D GAME</span>
-              <h3 style="font-size: 20px; font-weight: 800; color: #FFFFFF;">MinePuzzle Daily</h3>
-            </div>
+          <div id="tax-panel-authority" class="bs-tax-authority-tag">🇺🇸 United States • IRS Form 1040 Schedule C</div>
+          <h3 id="tax-panel-title">Ready-to-File IRS Schedule C Excel Workbook &amp; Receipt Proof</h3>
+          <p id="tax-panel-lead" class="bs-tax-panel-lead">
+            Built for 1099 freelancers, gig drivers, independent contractors, and single-member LLCs filing US federal self-employment taxes.
+          </p>
+          <ul id="tax-panel-rules" class="bs-tax-rules-list"></ul>
+        </div>
+
+        <div class="bs-form-sheet-card">
+          <div class="bs-sheet-header">
+            <span id="tax-sheet-code" class="bs-sheet-code">Form 1040 • Schedule C</span>
+            <span id="tax-sheet-fy" class="bs-sheet-fy">Jan 1 – Dec 31 (USD $)</span>
           </div>
-          <p style="color: var(--text-dim); font-size: 14px; line-height: 1.6; margin-bottom: 24px;" data-i18n="mine_desc">
-            Cyber-Neon 3D Minesweeper puzzle challenge. Solve daily boards, build winning streaks, and climb global leaderboards.
+          <div id="tax-sheet-rows" class="bs-sheet-rows"></div>
+          <div class="bs-export-pills">
+            <span class="bs-export-pill" data-i18n="pill_xlsx">📊 Live-Formula .XLSX</span>
+            <span class="bs-export-pill" data-i18n="pill_pdf">📎 Original Receipt .PDF Annex</span>
+            <span class="bs-export-pill" data-i18n="pill_offline">🔒 Calculated 100% On-Device</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Khối 3: Privacy & Zero-Login Security Vault -->
+  <section id="security" class="bs-section alt">
+    <div class="bs-container">
+      <div class="bs-security-banner">
+        <div class="bs-section-head" style="margin-bottom: 0;">
+          <span class="bs-eyebrow" data-i18n="sec_eyebrow">STRICT FINANCIAL PRIVACY BY DESIGN</span>
+          <h2 class="bs-section-title" data-i18n="sec_heading">Zero Login. Zero Cloud Snooping. Your Books Stay on Your Phone.</h2>
+          <p class="bs-section-desc" data-i18n="sec_desc">
+            Unlike cloud accounting apps that force you to register an account, link bank logins, and store sensitive invoices on third-party servers, BillSnap AI keeps you in total control.
           </p>
         </div>
-        <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 16px;">
-          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-            <a href="https://apps.apple.com/app/minepuzzle-daily/id6831532478" target="_blank" rel="noopener" class="btn-store" style="padding: 8px 14px;">
-              <span class="btn-store-icon">🍏</span>
-              <div><span class="btn-store-main" style="font-size: 13px;">App Store</span></div>
-            </a>
-            <a href="https://play.google.com/store/apps/details?id=com.minepuzzle.daily" target="_blank" rel="noopener" class="btn-store" style="padding: 8px 14px;">
-              <span class="btn-store-icon">▶</span>
-              <div><span class="btn-store-main" style="font-size: 13px;">Google Play</span></div>
-            </a>
-            <a href="https://www.facebook.com/reel/1132181576341875/" target="_blank" rel="noopener" class="btn-store" style="padding: 8px 14px; border-color: rgba(59, 130, 246, 0.45);">
-              <span class="btn-store-icon" style="color: #60A5FA;">🎬</span>
-              <div><span class="btn-store-main" style="font-size: 13px; color: #60A5FA;">Watch Reel</span></div>
-            </a>
+
+        <div class="bs-security-grid">
+          <div class="bs-sec-card highlight">
+            <div class="bs-sec-icon">🚫👤</div>
+            <h3 data-i18n="sec_1_title">No Login • No Account Required</h3>
+            <p data-i18n="sec_1_desc">
+              Install and start scanning receipts immediately. BillSnap AI never asks for an email sign-up, phone number, password, or bank login to use the app.
+            </p>
           </div>
-          <a href="privacy/minepuzzle.html" style="font-size: 13px; color: var(--text-dim); text-decoration: none;" data-i18n="link_privacy">Privacy Policy</a>
+
+          <div class="bs-sec-card">
+            <div class="bs-sec-icon">📱</div>
+            <h3 data-i18n="sec_2_title">100% On-Device SQLite Ledger</h3>
+            <p data-i18n="sec_2_desc">
+              All receipt records, merchant totals, mileage entries, and tax profiles reside locally on your physical iPhone or Android device.
+            </p>
+          </div>
+
+          <div class="bs-sec-card">
+            <div class="bs-sec-icon">🔐</div>
+            <h3 data-i18n="sec_3_title">AES-256 Hardware-Locked Tax IDs</h3>
+            <p data-i18n="sec_3_desc">
+              Optional taxpayer numbers (SSN/EIN, UK UTR, Canadian SIN, Australian ABN/TFN) used on exported forms are encrypted via iOS Keychain / Android Keystore and never sent to any server or AI.
+            </p>
+          </div>
+
+          <div class="bs-sec-card">
+            <div class="bs-sec-icon">🔄</div>
+            <h3 data-i18n="sec_4_title">Private iCloud, Drive &amp; ZIP Backup</h3>
+            <p data-i18n="sec_4_desc">
+              Back up directly to your own personal Apple iCloud, Google Drive, or portable ZIP archive to switch seamlessly between iPhone and Android.
+            </p>
+          </div>
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- About Section -->
-    <section class="tech-banner" id="about" style="margin-bottom: 60px;">
-      <div class="tech-grid">
-        <div class="tech-item">
-          <div class="tech-icon">🛡️</div>
-          <div>
-            <h4 class="tech-title" data-i18n="tech_1_title">On-Device Privacy</h4>
-            <p class="tech-desc" data-i18n="tech_1_desc">Zero sale of user personal data. All preferences and calculations run strictly on your device.</p>
-          </div>
+  <!-- Khối 4: Real App Walkthrough (Video + Localized Screens) -->
+  <section id="demo" class="bs-section">
+    <div class="bs-container">
+      <div class="bs-section-head">
+        <span class="bs-eyebrow" data-i18n="demo_eyebrow">REAL APP WALKTHROUGH</span>
+        <h2 class="bs-section-title" data-i18n="demo_heading">From Paper Receipt to Audit-Ready Workbook in Seconds</h2>
+        <p class="bs-section-desc" data-i18n="demo_desc">
+          Watch real-device scanning and browse key screens inside BillSnap AI.
+        </p>
+      </div>
+
+      <div class="bs-demo-layout">
+        <div class="bs-video-phone">
+          <video playsinline controls muted loop preload="metadata" poster="assets/billsnap/screens/en/01_home_ledger.png">
+            <source src="assets/billsnap/demo_video.mp4" type="video/mp4">
+          </video>
         </div>
-        <div class="tech-item">
-          <div class="tech-icon">🌐</div>
-          <div>
-            <h4 class="tech-title" data-i18n="tech_2_title">Multi-Language Native UI</h4>
-            <p class="tech-desc" data-i18n="tech_2_desc">Seamless native experience matching user device locales across 177 countries.</p>
-          </div>
-        </div>
-        <div class="tech-item">
-          <div class="tech-icon">🚀</div>
-          <div>
-            <h4 class="tech-title" data-i18n="tech_3_title">Native 60–120 FPS</h4>
-            <p class="tech-desc" data-i18n="tech_3_desc">Built with Kotlin, Flutter, and high-performance native engines for smooth responsiveness.</p>
-          </div>
+
+        <div id="bs-gallery-track" class="bs-gallery-track">
+          <!-- Populated dynamically in EN / VI by billsnap-site.js -->
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-  </main>
+  <!-- Khối 5: Comparison Table -->
+  <section id="comparison" class="bs-section alt">
+    <div class="bs-container">
+      <div class="bs-section-head">
+        <span class="bs-eyebrow" data-i18n="comp_eyebrow">HONEST VALUE COMPARISON</span>
+        <h2 class="bs-section-title" data-i18n="comp_heading">Why Self-Employed Pros Choose BillSnap AI</h2>
+        <p class="bs-section-desc" data-i18n="comp_desc">
+          Official multi-country tax schedules without $200–$400/year bookkeeping bloat.
+        </p>
+      </div>
+
+      <div class="bs-table-wrap">
+        <table class="bs-comp-table">
+          <thead>
+            <tr>
+              <th data-i18n="th_item">Capability</th>
+              <th data-i18n="th_manual">Shoebox &amp; Manual Excel</th>
+              <th data-i18n="th_generic">Typical Cloud Receipt Apps</th>
+              <th class="col-bs" data-i18n="th_bs">BillSnap AI (v1.1.0)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong data-i18n="c1_k">Account &amp; Login Requirement</strong></td>
+              <td data-i18n="c1_m">None, but hours of manual typing</td>
+              <td data-i18n="c1_g">Mandatory email account &amp; cloud sync</td>
+              <td class="col-bs" data-i18n="c1_b">Zero login / No account required</td>
+            </tr>
+            <tr>
+              <td><strong data-i18n="c2_k">Official Country Tax Workbooks</strong></td>
+              <td data-i18n="c2_m">Build formulas yourself from scratch</td>
+              <td data-i18n="c2_g">Generic CSV/PDF list only (no government forms)</td>
+              <td class="col-bs" data-i18n="c2_b">US Schedule C, UK SA103, CA T2125, AU ATO + Global</td>
+            </tr>
+            <tr>
+              <td><strong data-i18n="c3_k">Country Meal &amp; VAT/GST Rules</strong></td>
+              <td data-i18n="c3_m">Easy to miscalculate &amp; risk audit</td>
+              <td data-i18n="c3_g">Manual tax adjustments required</td>
+              <td class="col-bs" data-i18n="c3_b">Auto 50% US/CA meals, 0% UK/AU entertainment &amp; VAT/GST split</td>
+            </tr>
+            <tr>
+              <td><strong data-i18n="c4_k">Tax ID &amp; Data Storage</strong></td>
+              <td data-i18n="c4_m">Unencrypted local spreadsheets</td>
+              <td data-i18n="c4_g">Uploaded to vendor cloud databases</td>
+              <td class="col-bs" data-i18n="c4_b">100% on-device SQLite + AES-256 Keychain/Keystore</td>
+            </tr>
+            <tr>
+              <td><strong data-i18n="c5_k">Supported Languages</strong></td>
+              <td data-i18n="c5_m">Single language</td>
+              <td data-i18n="c5_g">Usually English + 3–5 languages</td>
+              <td class="col-bs" data-i18n="c5_b">91 languages (UI + Tax Guides + Exported Reports)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Khối 6: Official Support & FAQ (#support) -->
+  <section id="support" class="bs-section">
+    <div class="bs-container">
+      <div class="bs-section-head">
+        <span class="bs-eyebrow" data-i18n="sup_eyebrow">OFFICIAL APP SUPPORT &amp; FAQ</span>
+        <h2 class="bs-section-title" data-i18n="sup_heading">Need Help? Fast Support Built Right Into the App</h2>
+        <p class="bs-section-desc" data-i18n="sup_desc">
+          Answers to common questions for iOS and Android users.
+        </p>
+      </div>
+
+      <div class="bs-support-grid">
+        <div class="bs-faq-card">
+          <h3 data-i18n="faq_1_q">How do I report an issue or request a feature?</h3>
+          <p data-i18n="faq_1_a">
+            Open BillSnap AI → tap Menu → tap 'Report Issue / Feedback'. You can send technical diagnostics or an optional screenshot in 1 tap — no private receipts or tax IDs are ever attached.
+          </p>
+        </div>
+
+        <div class="bs-faq-card">
+          <h3 data-i18n="faq_2_q">How do I transfer my receipts to a new phone (iOS ⇄ Android)?</h3>
+          <p data-i18n="faq_2_a">
+            Go to Settings → Backup &amp; Restore. Export a complete portable .ZIP backup (or sync via your private iCloud / Google Drive) and restore it on your new iPhone or Android phone in seconds.
+          </p>
+        </div>
+
+        <div class="bs-faq-card">
+          <h3 data-i18n="faq_3_q">How do I restore my Pro subscription?</h3>
+          <p data-i18n="faq_3_a">
+            Open BillSnap AI → Upgrade / Pro screen → tap 'Restore Purchases' while signed in to the same Apple ID or Google Play account. Subscriptions can be managed anytime in your device's App Store / Google Play settings.
+          </p>
+        </div>
+
+        <div class="bs-faq-card">
+          <h3 data-i18n="faq_4_q">Does BillSnap AI replace a certified CPA or chartered accountant?</h3>
+          <p data-i18n="faq_4_a">
+            BillSnap AI automates receipt extraction, country tax mapping, and live-formula Excel/PDF schedules so you or your accountant save hours of prep work. Always review final figures before filing with IRS, HMRC, CRA, ATO, or local tax authorities.
+          </p>
+        </div>
+      </div>
+
+      <div class="bs-contact-bar">
+        <div>
+          <strong style="color: var(--bs-navy); font-size: 16px; display: block;" data-i18n="contact_title">Direct Engineering &amp; Customer Support</strong>
+          <span style="color: var(--bs-muted); font-size: 13.5px;" data-i18n="contact_sub">We typically respond within 24 hours.</span>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+          <a href="mailto:gaming.assist.vn@gmail.com" class="bs-btn-nav">✉️ gaming.assist.vn@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- Footer -->
-  <footer style="text-align: center; padding: 40px 20px; border-top: 1px solid rgba(255,255,255,0.08); color: #888; font-size: 13px;">
-    <div style="margin-bottom: 12px;">
-      <a href="index.html" style="color: #A0A5B5; margin: 0 10px; text-decoration: none;">Home</a>
-      <a href="t11.html" style="color: #A0A5B5; margin: 0 10px; text-decoration: none;">T11 Auto Helper</a>
-      <a href="billsnap.html" style="color: #A0A5B5; margin: 0 10px; text-decoration: none;">BillSnap AI</a>
-      <a href="privacy.html" style="color: #A0A5B5; margin: 0 10px; text-decoration: none;">Privacy Center</a>
-      <a href="terms.html" style="color: #A0A5B5; margin: 0 10px; text-decoration: none;">Terms of Service</a>
-      <a href="https://www.facebook.com/profile.php?id=61596232747926" target="_blank" rel="noopener" style="color: #00E5FF; margin: 0 10px; text-decoration: none; font-weight: 600;">Facebook Page</a>
-      <a href="mailto:gaming.assist.vn@gmail.com" style="color: #A0A5B5; margin: 0 10px; text-decoration: none;">Contact Support</a>
+  <footer class="bs-footer">
+    <div class="bs-container">
+      <div class="bs-footer-inner">
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <img src="assets/billsnap/app_icon.png" alt="BillSnap AI" width="32" height="32" style="border-radius: 8px;">
+          <strong style="color: #FFFFFF; font-size: 16px;">BillSnap AI</strong>
+        </div>
+
+        <div class="bs-footer-links">
+          <a href="https://apps.apple.com/app/billsnap-ai-receipt-scanner/id6825898700" target="_blank" rel="noopener" data-store-track="ios_footer">App Store (iOS)</a>
+          <a href="https://play.google.com/store/apps/details?id=com.billsnap.ai" target="_blank" rel="noopener" data-store-track="android_footer">Google Play (Android)</a>
+          <a href="#support" data-i18n="nav_support">Support</a>
+          <a href="privacy/billsnap.html" data-i18n="nav_privacy">Privacy Policy</a>
+          <a href="terms.html" data-i18n="nav_terms">Terms</a>
+        </div>
+      </div>
+
+      <p class="bs-disclaimer" style="margin-bottom: 10px;" data-i18n="footer_disclaimer">
+        Tax Disclaimer: BillSnap AI is an independent self-help bookkeeping and tax-organization software tool. It does not provide certified CPA, legal, or tax advisory services, and is not affiliated with the IRS, HMRC, CRA, ATO, or IRAS.
+      </p>
+      <p class="bs-disclaimer" data-i18n="footer_copy">
+        © 2026 BillSnap AI • Published by Assist Studio (Van Trung Tran). All rights reserved.
+      </p>
     </div>
-    © 2026 Assist Gaming &amp; Tech Studio. All rights reserved.
   </footer>
 
-  <!-- Language Tabs & Dual EN/VI Video + Screen Swapping Script -->
-  <script>
-    const translations = {
-      en: {
-        nav_home: "Home",
-        nav_apps: "Apps & Games",
-        nav_about: "About",
-        nav_privacy: "Privacy Center",
-        nav_terms: "Terms",
-        hero_badge: "✨ OFFICIAL DEVELOPER PORTAL",
-        hero_title_1: "Smart Utilities.",
-        hero_title_2: "Next-Gen Experiences.",
-        hero_desc: "We are an independent studio creating AI-powered financial tools, smart Android productivity assistants, and high-performance mobile games.",
-        section_products: "Featured Products",
-        gp_get_it: "GET IT ON",
-        t11_category: "ANDROID UTILITY • 5,000+ DOWNLOADS",
-        t11_desc: "Daily squad condition, rest (Green), and morale (Red) assistant for football managers on Android 11+. Powered by official Android Accessibility touch gestures with one-time screen calibration, floating one-tap control bar, 15 languages, and 100% on-device privacy.",
-        btn_t11_details: "View App Guide & Full Video →",
-        t11_video_note: "▶ English Guide Video (Switch EN / VI tab above)",
-        t11_video_src: "assets/t11/demo_en.mp4",
-        t11_poster_src: "assets/t11/poster_en.jpg",
-        billsnap_category: "AI UTILITY • EXPENSE ORGANIZER",
-        billsnap_desc: "Smart receipt scanner powered by Gemini Vision AI. Automatically extracts vendor, date, and totals, then classifies expenses into 48 IRS Schedule C tax lines. 100% on-device privacy with audit-ready Excel and PDF exports.",
-        btn_view_details: "View App Details & Screen →",
-        link_billsnap_privacy: "🛡️ Privacy Policy",
-        mine_category: "3D GAME",
-        mine_desc: "Cyber-Neon 3D Minesweeper puzzle challenge. Solve daily boards, build winning streaks, and climb global leaderboards.",
-        link_privacy: "Privacy Policy",
-        tech_1_title: "On-Device Privacy",
-        tech_1_desc: "Zero sale of user personal data. All preferences and calculations run strictly on your device.",
-        tech_2_title: "Multi-Language Native UI",
-        tech_2_desc: "Seamless native experience matching user device locales across 177 countries.",
-        tech_3_title: "Native 60–120 FPS",
-        tech_3_desc: "Built with Kotlin, Flutter, and high-performance native engines for smooth responsiveness.",
-        image_src: "assets/billsnap_screen_en.png"
-      },
-      vi: {
-        nav_home: "Trang chủ",
-        nav_apps: "Sản phẩm",
-        nav_about: "Giới thiệu",
-        nav_privacy: "Chính sách bảo mật",
-        nav_terms: "Điều khoản",
-        hero_badge: "✨ CỔNG THÔNG TIN NHÀ PHÁT TRIỂN",
-        hero_title_1: "Tiện ích Thông minh.",
-        hero_title_2: "Trải nghiệm Đỉnh cao.",
-        hero_desc: "Chúng tôi là studio độc lập phát triển các công cụ tài chính AI, trợ lý tiện ích thông minh trên Android và trò chơi di động chất lượng cao.",
-        section_products: "Sản phẩm Tiêu biểu",
-        gp_get_it: "TẢI TRÊN",
-        t11_category: "TIỆN ÍCH ANDROID • 5.000+ LƯỢT TẢI",
-        t11_desc: "Trợ lý quản lý Thể lực (Gói Xanh) và Tinh thần (Gói Đỏ) hằng ngày dành cho HLV trên Android 11+. Sử dụng dịch vụ Trợ năng chuẩn của Android để mô phỏng chạm tự nhiên, chấm tọa độ 1 lần, thanh điều khiển nổi gọn nhẹ, hỗ trợ 15 ngôn ngữ và an toàn 100% trên thiết bị.",
-        btn_t11_details: "Xem Hướng dẫn & Video Đầy đủ →",
-        t11_video_note: "▶ Video Hướng dẫn Tiếng Việt (Chọn tab EN / VI ở trên)",
-        t11_video_src: "assets/t11/demo_vi.mp4",
-        t11_poster_src: "assets/t11/poster_vi.jpg",
-        billsnap_category: "TIỆN ÍCH AI • QUẢN LÝ THUẾ",
-        billsnap_desc: "Trợ lý quét hóa đơn thông minh ứng dụng Gemini Vision AI. Tự động trích xuất thông tin biên lai và phân loại chi phí vào 48 danh mục thuế IRS Schedule C. Bảo mật 100% trên thiết bị, xuất báo cáo Excel và PDF chuẩn kiểm toán.",
-        btn_view_details: "Xem chi tiết & Màn hình App →",
-        link_billsnap_privacy: "🛡️ Chính sách bảo mật",
-        mine_category: "TRÒ CHƠI 3D",
-        mine_desc: "Trò chơi Dò Mìn 3D phong cách Cyber-Neon. Thử thách giải đố mỗi ngày, xây dựng chuỗi thắng và thi đua bảng xếp hạng toàn cầu.",
-        link_privacy: "Chính sách bảo mật",
-        tech_1_title: "Bảo mật trên Thiết bị",
-        tech_1_desc: "Mọi cấu hình và dữ liệu người dùng được xử lý cục bộ ngay trên thiết bị.",
-        tech_2_title: "Đa Ngôn Ngữ Tự Động",
-        tech_2_desc: "Trải nghiệm mượt mà tự động đồng bộ theo ngôn ngữ thiết bị tại 177 quốc gia.",
-        tech_3_title: "Hiệu năng 60–120 FPS",
-        tech_3_desc: "Xây dựng bằng Kotlin, Flutter và engine gốc hiệu năng cao cho phản hồi tức thì.",
-        image_src: "assets/billsnap_screen_vi.png"
-      }
-    };
+  <!-- Sticky Mobile Bottom Install Bar -->
+  <div class="bs-mobile-bar">
+    <div style="display: flex; align-items: center; gap: 10px; min-width: 0;">
+      <img src="assets/billsnap/app_icon.png" alt="BillSnap AI" width="38" height="38" style="border-radius: 10px; flex-shrink: 0;">
+      <div style="min-width: 0;">
+        <strong style="display: block; font-size: 14px; color: var(--bs-navy); line-height: 1.2;">BillSnap AI</strong>
+        <span style="display: block; font-size: 11px; color: var(--bs-emerald); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;" data-i18n="mobile_sub">15 Free AI Scans • No Login</span>
+      </div>
+    </div>
+    <div style="display: flex; gap: 6px; flex-shrink: 0;">
+      <a href="https://apps.apple.com/app/billsnap-ai-receipt-scanner/id6825898700"
+         target="_blank"
+         rel="noopener"
+         data-store-track="ios_sticky"
+         style="background: var(--bs-navy); color: #FFF; text-decoration: none; font-size: 12.5px; font-weight: 800; padding: 8px 12px; border-radius: 10px;">iOS</a>
+      <a href="https://play.google.com/store/apps/details?id=com.billsnap.ai"
+         target="_blank"
+         rel="noopener"
+         data-store-track="android_sticky"
+         style="background: var(--bs-emerald); color: #FFF; text-decoration: none; font-size: 12.5px; font-weight: 800; padding: 8px 12px; border-radius: 10px;">Android</a>
+    </div>
+  </div>
 
-    let currentLang = 'en';
-
-    function setLanguage(lang) {
-      if (!translations[lang]) lang = 'en';
-      currentLang = lang;
-      sessionStorage.setItem('studio_manual_lang', currentLang);
-      localStorage.setItem('studio_lang', currentLang);
-      document.documentElement.lang = currentLang;
-      applyLanguage(currentLang);
-    }
-
-    function applyLanguage(lang) {
-      const data = translations[lang];
-
-      const btnEn = document.getElementById('lang-tab-en');
-      const btnVi = document.getElementById('lang-tab-vi');
-      if (btnEn) btnEn.classList.toggle('active', lang === 'en');
-      if (btnVi) btnVi.classList.toggle('active', lang === 'vi');
-
-      // Update text
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (data[key]) {
-          el.textContent = data[key];
-        }
-      });
-
-      // Swap BillSnap preview image (EN <-> VI)
-      const homeImg = document.getElementById('home-billsnap-screen');
-      if (homeImg) {
-        homeImg.src = data.image_src;
-      }
-
-      // Swap T11 Auto Helper video (EN video <-> VI video)
-      const t11Video = document.getElementById('home-t11-video');
-      const t11Src = document.getElementById('home-t11-video-src');
-      if (t11Video && t11Src) {
-        t11Video.poster = data.t11_poster_src;
-        if (t11Src.getAttribute('src') !== data.t11_video_src) {
-          const wasPlaying = !t11Video.paused;
-          t11Src.setAttribute('src', data.t11_video_src);
-          t11Video.load();
-          if (wasPlaying) {
-            t11Video.play().catch(() => {});
-          }
-        }
-      }
-    }
-
-    async function fetchGeoCountry(url, ms) {
-      const ctrl = new AbortController();
-      const timer = setTimeout(() => ctrl.abort(), ms);
-      try {
-        const res = await fetch(url, { signal: ctrl.signal });
-        clearTimeout(timer);
-        if (res.ok) return await res.json();
-      } catch (e) {
-        clearTimeout(timer);
-      }
-      return null;
-    }
-
-    async function detectPortalLangByIP() {
-      const params = new URLSearchParams(window.location.search);
-      const urlLang = (params.get('lang') || '').toLowerCase();
-      if (urlLang === 'vi' || urlLang === 'en') return urlLang;
-
-      const manual = sessionStorage.getItem('studio_manual_lang');
-      if (manual === 'vi' || manual === 'en') return manual;
-
-      // Primary Geo-IP: api.country.is -> Fallback: ipapi.co
-      const d1 = await fetchGeoCountry('https://api.country.is/', 1200);
-      if (d1 && d1.country) {
-        return String(d1.country).toUpperCase() === 'VN' ? 'vi' : 'en';
-      }
-      const d2 = await fetchGeoCountry('https://ipapi.co/json/', 1500);
-      if (d2 && d2.country_code) {
-        return String(d2.country_code).toUpperCase() === 'VN' ? 'vi' : 'en';
-      }
-
-      // Fallback: Timezone / Browser language
-      try {
-        const tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || '').toLowerCase();
-        if (tz.includes('ho_chi_minh') || tz.includes('saigon')) return 'vi';
-      } catch (e) {}
-      return (navigator.language || '').toLowerCase().startsWith('vi') ? 'vi' : 'en';
-    }
-
-    document.addEventListener('DOMContentLoaded', async () => {
-      const tzGuess = ((Intl.DateTimeFormat().resolvedOptions().timeZone || '').toLowerCase().includes('ho_chi_minh') || (navigator.language || '').toLowerCase().startsWith('vi')) ? 'vi' : 'en';
-      currentLang = sessionStorage.getItem('studio_manual_lang') || tzGuess;
-      applyLanguage(currentLang);
-
-      const detected = await detectPortalLangByIP();
-      if (detected !== currentLang) {
-        currentLang = detected;
-        applyLanguage(currentLang);
-      }
-    });
-  </script>
-
+  <script src="js/billsnap-site.js?v=110"></script>
 </body>
 </html>
